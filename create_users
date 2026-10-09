@@ -1,0 +1,77 @@
+Script started on 2026-10-09 14:38:53+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="159" LINES="14"]
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ /etfc/[K[K[Kc/shadow
+[?2004lbash: /etc/shadow: Permission denied
+[?2004h[0;32m@AxelMolina123 [1;31m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ [7m set_passwords.sh[27m set_passwords.sh
+[?2004lbash: set_passwords.sh: command not found
+[?2004h[0;32m@AxelMolina123 [1;31m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo passwd codespace
+[?2004lNew password: 
+Retype new password: 
+Sorry, passwords do not match.
+passwd: Authentication token manipulation error
+passwd: password unchanged
+[?2004h[0;32m@AxelMolina123 [1;31m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo passwd [K codespace
+[?2004lNew password: 
+Retype new password: 
+passwd: password updated successfully
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ paddw[K[K[Ksswd [K a[K[K[K[K[K[K[K[Ksudo passwd atanaka
+[?2004lNew password: 
+Retype new password: 
+passwd: password updated successfully
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo passwd alee 
+[?2004lNew password: 
+Retype new password: 
+passwd: password updated successfully
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ rpatel;[K[K[K[K[K[K[Ksudo passwd ra[Kpatel
+[?2004lNew password: 
+Retype new password: 
+passwd: password updated successfully
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo /etd/[K[Kc/shadow
+[?2004lsudo: /etc/shadow: command not found
+[?2004h[0;32m@AxelMolina123 [1;31m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo cat/[K[K[K[K/cat/sh[K[K[K[K[K[K[Kcat/shadpow[K[K[Kow
+[?2004lsudo: cat/shadow: command not found
+[?2004h[0;32m@AxelMolina123 [1;31m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ sudo .e[K[K/etc/cat[K[K[K[Kc[K[K[Kc[K[Kc[K[Kcat/etc[K[K[K[K[K[K[K[K cay[Kt /etc/shadpw[K[Kow
+[?2004lroot:*:20701:0:99999:7:::
+daemon:*:20701:0:99999:7:::
+bin:*:20701:0:99999:7:::
+sys:*:20701:0:99999:7:::
+sync:*:20701:0:99999:7:::
+games:*:20701:0:99999:7:::
+man:*:20701:0:99999:7:::
+lp:*:20701:0:99999:7:::
+mail:*:20701:0:99999:7:::
+news:*:20701:0:99999:7:::
+uucp:*:20701:0:99999:7:::
+proxy:*:20701:0:99999:7:::
+www-data:*:20701:0:99999:7:::
+backup:*:20701:0:99999:7:::
+list:*:20701:0:99999:7:::
+irc:*:20701:0:99999:7:::
+_apt:*:20701:0:99999:7:::
+nobody:*:20701:0:99999:7:::
+systemd-network:!*:20706::::::
+messagebus:!:20706::::::
+polkitd:!*:20706::::::
+codespace:$y$j9T$dG/wIzjs/dInk0jT79xRy1$MgzzCYCRMTZpeQ89.UglqBqsY5vdQZFEvP7ANiOfic2:20735:0:99999:7:::
+sshd:!:20706::::::
+atanaka:$y$j9T$4s5/p.80A5i7GBq9S0HyG1$kSZ.pIkye8gqZw8rBUoDDmhizqSPajvNQlyOYarMZgB:20735:0:99999:7:::
+alee:$y$j9T$IF2Rf5Bk.RwPj7xDymw7j/$.a7ZYqo0MgYIEhuFXroIVX5Q3ItAjfD9b.HTgWFpMK/:20735:0:99999:7:::
+rpatel:$y$j9T$g.6pGgaLf.Id.a3uzvNll0$d8CRrhw0sb/AZrvlnVCo.hpeEzDBAmD70h.7m4PN0e0:20735:0:99999:7:::
+[?2004h[0;32m@AxelMolina123 [0m➜ [1;34m/workspaces/Intro_Cyber [0;36m([1;31mmain[0;36m) [0m$ [7msudo cat /etc/shadow[27msudo cat /etc/shadow
+[?2004lroot:*:20701:0:99999:7:::
+daemon:*:20701:0:99999:7:::
+bin:*:20701:0:99999:7:::
+sys:*:20701:0:99999:7:::
+sync:*:20701:0:99999:7:::
+games:*:20701:0:99999:7:::
+man:*:20701:0:99999:7:::
+lp:*:20701:0:99999:7:::
+mail:*:20701:0:99999:7:::
+news:*:20701:0:99999:7:::
+uucp:*:20701:0:99999:7:::
+proxy:*:20701:0:99999:7:::
+www-data:*:20701:0:99999:7:::
+backup:*:20701:0:99999:7:::
+list:*:20701:0:99999:7:::
+irc:*:20701:0:99999:7:::
+_apt:*:20701:0:99999:7:::
+nobody:*:20701:0:99999:7::
